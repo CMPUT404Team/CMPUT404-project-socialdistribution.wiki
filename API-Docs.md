@@ -1,30 +1,30 @@
-Endpoint: /posts/<pid>/comments
-API endpoint that allows the comments of a post to be viewed.
-Example:
-Input: http://localhost:8000/posts/ea8c25f6-35d6-4918-8232-e6df8e697424/comments
+Endpoint: /posts/<pid>/comments      
+API endpoint that allows the comments of a post to be viewed.        
+Example:        
+Input: http://localhost:8000/posts/ea8c25f6-35d6-4918-8232-e6df8e697424/comments       
 
-Output:
+Output:       
 
-`HTTP 200 OK`
-`Allow: GET, POST, HEAD, OPTIONS`
-`Content-Type: application/json`
-`Vary: Accept`
+`HTTP 200 OK`       
+`Allow: GET, POST, HEAD, OPTIONS`          
+`Content-Type: application/json`        
+`Vary: Accept`           
 
-`[`
-    `{`
-        `"author": {`
-            `"url": "http://localhost:8000/author/6384edbd-27bb-4ee5-9ac6-e2b22b27d9c3/",`
-            `"id": "6384edbd-27bb-4ee5-9ac6-e2b22b27d9c3",`
-            `"displayName": "asdf",`
-            `"host": "a",`
-            `"friends": []`
-        `},`
-        `"pubDate": "2016-11-26T02:08:42Z",`
-        `"comment": "First Comment!!",`
-        `"guid": "db42e75f-4045-415a-8969-f8601360981a"`
-    `}`
-`]`
-
+`[`             
+    `{`              
+        `"author": {`              
+            `"url": "http://localhost:8000/author/6384edbd-27bb-4ee5-9ac6-e2b22b27d9c3/",`           
+            `"id": "6384edbd-27bb-4ee5-9ac6-e2b22b27d9c3",`            
+            `"displayName": "asdf",`             
+            `"host": "a",`             
+            `"friends": []`                   
+        `},`               
+        `"pubDate": "2016-11-26T02:08:42Z",`                 
+        `"comment": "First Comment!!",`                
+        `"guid": "db42e75f-4045-415a-8969-f8601360981a"`          
+    `}`             
+`]`               
+       
 
 Endpoint: /author/<pk>/
 Used to get the profile information of an author.
