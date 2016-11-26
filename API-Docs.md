@@ -11,7 +11,7 @@ Output:
 `Vary: Accept`           
 
 `[`             
-<t> `{`              
+<T> `{`              
         `"author": {`              
             `"url": "http://localhost:8000/author/6384edbd-27bb-4ee5-9ac6-e2b22b27d9c3/",`           
             `"id": "6384edbd-27bb-4ee5-9ac6-e2b22b27d9c3",`            
